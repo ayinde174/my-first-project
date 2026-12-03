@@ -1,0 +1,9 @@
+# group TMMY - algorithm: SJF
+# name arrival burst priority
+
+P1 0 1 4
+P2 2 8 4
+P3 3 8 1
+P4 6 3 3
+P5 9 2 5
+P6 11 8 4
